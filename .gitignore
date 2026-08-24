@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+*token*
+*credential*
+settings.yaml
+
+# Generated or private input/output assets
+_dsh-ready/
+_pdf-rendered/
+samples/
+input/
+output/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.pdf
+*.log
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
